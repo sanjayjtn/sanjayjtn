@@ -64,7 +64,6 @@ Transformer, tokenizer and training loop written by hand, trained from random in
 
 ### 🤝 Open to AI / ML engineering roles where reliability matters
 
-<a href="mailto:kcsanjayj@gmail.com"><img src="https://img.shields.io/badge/kcsanjayj@gmail.com-f43f5e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,50:6d28d9,100:f43f5e&height=100&section=footer" alt="" width="100%" />
 
